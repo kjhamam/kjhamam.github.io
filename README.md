@@ -1,4 +1,4 @@
-# 포토부스
+# 4cut · 두창교회 포토부스
 
 브라우저만 있으면 되는 포토부스. https://kjhamam.github.io/
 
